@@ -1,0 +1,339 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Artwork — Muzali Arts Gallery</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141311'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23C9A46C'%3EM%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFB59E',
+        'on-primary': '#5C1902',
+        'primary-container': '#D97757',
+        'on-primary-container': '#141311',
+        'secondary': '#E8C086',
+        'on-secondary': '#432C00',
+        'secondary-container': '#5D4213',
+        'on-secondary-container': '#FFEEDA',
+        'terracotta': '#D97757',
+        'antique-gold': '#C9A46C',
+        'ivory': '#F5F0EC',
+        'background': '#141311',
+        'on-background': '#F5F0EC',
+        'surface': '#141311',
+        'surface-container-lowest': '#0F0E0C',
+        'surface-container-low': '#1D1B19',
+        'surface-container': '#211F1D',
+        'surface-container-high': '#2B2A27',
+        'surface-container-highest': '#363432',
+        'on-surface': '#F5F0EC',
+        'on-surface-variant': '#B8AFA6',
+        'outline': '#9E958C',
+        'outline-variant': '#322E2A',
+        'inverse-surface': '#F5F0EC',
+        'inverse-on-surface': '#141311',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['80px', { lineHeight: '82px', letterSpacing: '-2px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'artwork-hover': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'artwork-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'artwork-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-sm">
+          <svg class="w-7 h-7 text-antique-gold shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M32 6L38 22L54 14L44 29L58 36L41 40L48 56L33 44L26 58L24 41L8 46L20 33L6 24L23 23L18 8L32 20V6Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"></path>
+            <circle cx="32" cy="32" r="5" stroke="currentColor" stroke-width="1.6"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tracking-wide leading-none">MUZALI</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline uppercase tracking-widest leading-none mt-1">Arts Gallery</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="index.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Home</a>
+          <a href="about.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+          <a href="gallery.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Gallery</a>
+          <a href="categories.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Categories</a>
+          <a href="custom-artwork.html" data-design-text-token="label-lg" class="font-body text-label-lg text-terracotta border-b border-terracotta pb-0.5">Custom Art</a>
+          <a href="contact.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex group items-center gap-gutter-md bg-inverse-surface text-inverse-on-surface pl-gutter-lg pr-gutter-xs py-gutter-xs rounded-full transition-colors duration-state-change hover:bg-secondary">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Enquire Now</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary-container" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-lg">north_east</span>
+            </span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-terracotta">
+            <span class="material-symbols-outlined text-body-lg">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-outline-variant bg-surface-container-low px-gutter-md py-gutter-lg">
+        <nav aria-label="Mobile" class="flex flex-col gap-gutter-md">
+          <a href="index.html" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Home</a>
+          <a href="about.html" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">About Us</a>
+          <a href="gallery.html" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Gallery / Collection</a>
+          <a href="categories.html" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Art Categories</a>
+          <a href="custom-artwork.html" class="font-body text-body-lg text-terracotta">Custom Artwork</a>
+          <a href="contact.html" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Intro + Large Studio Imagery -->
+      <section class="py-section-sm md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center mb-section-sm">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-terracotta">✦ Custom Artwork Enquiries</span>
+              <h1 data-design-text-token="display-xl" class="font-headline text-display-xl-mobile md:text-display-lg text-on-surface text-balance">
+                Personalised artwork <em class="italic text-terracotta block">enquiries, in Nagpur.</em>
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                If you are looking for artwork tailored to your space or have a personalised requirement in mind, reach out to Muzali Arts Gallery. Our studio welcomes direct conversations to discuss your ideas.
+              </p>
+            </div>
+            <div class="lg:col-span-6 aspect-[16/9] overflow-hidden bg-surface-container">
+              <img src="images/patinated-bronze-tortoise.webp" alt="Sculpted patinated bronze tortoise on dark stone floor inside Muzali Arts Gallery" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- Enquiry Form + WhatsApp Card -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pt-section-sm border-t border-outline-variant items-start">
+            <div class="lg:col-span-7 bg-surface-container-low border border-outline-variant p-gutter-xl rounded-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-gutter-xs">Send a Custom Artwork Enquiry</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mb-gutter-xl">Share your details and artwork interest below, and our Nagpur studio will respond directly.</p>
+
+              <form id="custom-enquiry-form" class="flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Name</span>
+                    <input type="text" required placeholder="Your full name" class="w-full bg-surface-container-lowest border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-outline focus:border-terracotta focus:ring-1 focus:ring-terracotta focus:outline-none">
+                  </label>
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Phone</span>
+                    <input type="tel" required placeholder="+91 00000 00000" class="w-full bg-surface-container-lowest border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-outline focus:border-terracotta focus:ring-1 focus:ring-terracotta focus:outline-none">
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Email</span>
+                    <input type="email" required placeholder="you@example.com" class="w-full bg-surface-container-lowest border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-outline focus:border-terracotta focus:ring-1 focus:ring-terracotta focus:outline-none">
+                  </label>
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Artwork Interest</span>
+                    <input type="text" placeholder="e.g. Vintage painting, textured canvas" class="w-full bg-surface-container-lowest border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-outline focus:border-terracotta focus:ring-1 focus:ring-terracotta focus:outline-none">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Message</span>
+                  <textarea rows="4" required placeholder="Tell us about the artwork or requirement you have in mind..." class="w-full bg-surface-container-lowest border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-outline focus:border-terracotta focus:ring-1 focus:ring-terracotta focus:outline-none"></textarea>
+                </label>
+
+                <div class="pt-gutter-xs flex flex-wrap items-center gap-gutter-md">
+                  <button type="submit" class="group inline-flex items-center gap-gutter-md bg-inverse-surface text-inverse-on-surface pl-gutter-lg pr-gutter-xs py-gutter-xs rounded-full hover:bg-secondary transition-colors">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg">Send Enquiry</span>
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary-container" aria-hidden="true">
+                      <span class="material-symbols-outlined text-body-lg">north_east</span>
+                    </span>
+                  </button>
+                  <span id="custom-form-status" hidden class="font-body text-body-sm text-secondary">Thank you — your enquiry has been noted for our studio.</span>
+                </div>
+              </form>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="aspect-square overflow-hidden bg-surface-container">
+                <img src="images/gallery-interior-deer.webp" alt="Muzali Arts Gallery interior featuring bronze deer sculptures, terracotta urns, and brass vessels" class="w-full h-full object-cover">
+              </div>
+
+              <div class="bg-surface-container-low border border-outline-variant p-gutter-xl rounded-sm flex flex-col gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-terracotta">✦ Direct Conversation</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Prefer WhatsApp?</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Connect directly with Muzali Arts Gallery on WhatsApp to share space photos or ask about artwork availability.
+                </p>
+                <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between bg-surface-container text-on-surface border border-outline-variant pl-gutter-lg pr-gutter-xs py-gutter-xs rounded-full hover:border-terracotta transition-colors">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Chat on WhatsApp</span>
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary-container" aria-hidden="true">
+                    <span class="material-symbols-outlined text-body-lg">chat</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest pt-section-sm overflow-hidden">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto pb-section-sm border-b border-outline-variant flex flex-col items-center gap-gutter-sm">
+          <span class="text-terracotta text-body-lg" aria-hidden="true">✦</span>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            From textured canvas to timeless form — every work holds <em class="italic text-terracotta">a story.</em>
+          </p>
+        </div>
+
+        <div class="py-section-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">MUZALI ARTS GALLERY</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+              A vintage-inspired art gallery and creative studio in Nagpur, Maharashtra, India.
+            </p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="contact.html" aria-label="Instagram placeholder" class="w-9 h-9 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-terracotta hover:text-terracotta transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md">photo_camera</span>
+              </a>
+              <a href="contact.html" aria-label="WhatsApp enquiry" class="w-9 h-9 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-terracotta hover:text-terracotta transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md">chat</span>
+              </a>
+              <a href="contact.html" aria-label="Email gallery" class="w-9 h-9 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-terracotta hover:text-terracotta transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md">mail</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-outline">Quick Links</span>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="index.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Home</a></li>
+              <li><a href="about.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">About Us</a></li>
+              <li><a href="gallery.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Gallery / Collection</a></li>
+              <li><a href="categories.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Art Categories</a></li>
+              <li><a href="custom-artwork.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Custom Artwork</a></li>
+              <li><a href="contact.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-outline">Visit</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Nagpur, Maharashtra, India</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Studio visits by prior enquiry</p>
+            <a href="contact.html" class="font-body text-body-sm text-terracotta underline underline-offset-4 hover:text-secondary">Enquire to visit</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-outline">Contact</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">hello@muzaliartsgallery.example</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">+91 00000 00000 (Placeholder)</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">@muzaliartsgallery</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full overflow-hidden select-none pointer-events-none pt-gutter-md" aria-hidden="true">
+        <p class="font-headline text-center text-surface-container-high tracking-widest leading-none uppercase text-[18vw] -mb-[4vw]">MUZALI</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const drawer = document.getElementById('mobile-nav-drawer');
+    if (menuBtn && drawer) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !drawer.hasAttribute('hidden');
+        if (isOpen) {
+          drawer.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          drawer.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    }
+    const form = document.getElementById('custom-enquiry-form');
+    const status = document.getElementById('custom-form-status');
+    if (form && status) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        status.removeAttribute('hidden');
+        form.reset();
+      });
+    }
+  </script>
+
+
+</body></html>
